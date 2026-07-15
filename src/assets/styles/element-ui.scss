@@ -1,0 +1,33 @@
+@import './variables.scss';
+
+body {
+
+  .el-select {
+
+    .el-input {
+
+      input {
+        background-color: $bg-color;
+        border: 1px solid transparent;
+        font-size: 16px;
+
+        &:focus {
+          border: 1px solid #409EFF;
+        }
+      }
+    }
+  }
+
+  .el-textarea {
+    textarea {
+      background-color: $bg-color;
+      border: 1px solid transparent;
+      font-size: 16px;
+
+      &:focus {
+        border: 1px solid #409EFF;
+      }
+    }
+  }
+
+}

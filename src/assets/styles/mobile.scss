@@ -1,0 +1,111 @@
+#app.mobile {
+  .home_wrapper {
+    padding: 0;
+
+    .home_container {
+
+      // 侧边栏
+      .sidebar_wrapper {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 2;
+        background: linear-gradient(to bottom, #dde7ff, #e3e5f5);
+
+        &:not(.expanded) .sidebar_content {
+          display: none;
+        }
+      }
+
+      // 内容区
+      .main-content {
+        .mc_wrapper {
+          border-radius: unset;
+
+          .chat {
+            height: calc(100% - 2rem - 32px);
+          }
+        }
+      }
+
+      // 顶部header
+      .mobile_header {
+        display: flex;
+      }
+
+      // 对话栏
+      .dialogue_outside {
+        padding: 0 1rem;
+
+        .main_dialogue_wrapper {
+          max-width: calc(100vw - 32px - 2rem);
+        }
+      }
+
+      // 介绍
+      .intro_wrapper {
+        .title {
+          width: 100%;
+
+          .text {
+            font-size: 18px;
+          }
+        }
+      }
+
+      // 底部输入框
+      .bottom_input_outside {
+        .bottom_input_wrapper {
+
+          .text {
+            margin: 0;
+
+            textarea {
+              min-height: 52px;
+            }
+          }
+
+          .delete {
+            display: none;
+          }
+        }
+      }
+
+      // 知识库管理
+      .kbm_wrapper {
+        padding: 0;
+        height: calc(100% - 2rem - 32px);
+
+        .kbm {
+          .kb_wrapper {    
+            .kb_container {
+              max-width: calc(100vw - 32px);
+
+              .btn-group {
+                flex-direction: column;
+                gap: 16px;
+
+                .el-button {
+                  margin-left: 0;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      // 折叠面板
+      .collapse_wrapper {
+        .content {
+          .row {
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+
